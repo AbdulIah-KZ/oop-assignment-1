@@ -12,7 +12,7 @@ public class Locker {
         }
         this.number = number;
         this.size = size;
-        this.owner = null; // null means no student is using this locker yet
+        this.owner = null;
     }
 
     public boolean isFree() {
@@ -45,13 +45,9 @@ public class Locker {
         return size - owner.getBagSize();
     }
 
-    public int getNumber() {
-        return number;
-    }
+    public int getNumber() {return number;}
 
-    public int getSize() {
-        return size;
-    }
+    public int getSize() {return size;}
 
     public Student getOwner() {
         return owner;
